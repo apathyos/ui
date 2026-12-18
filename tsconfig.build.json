@@ -1,0 +1,19 @@
+{
+    "extends": "./tsconfig.json",
+    "compilerOptions": {
+        "rootDir": "./lib",
+        "module": "ESNext",
+        "moduleResolution": "Bundler",
+        "outDir": "./dist",
+        "noEmit": false,
+        "noCheck": true,
+        "emitDeclarationOnly": false,
+        "declaration": true,
+        "declarationMap": true,
+        "sourceMap": true,
+        "jsx": "react-jsx",
+        "jsxImportSource": "ags/gtk4",
+    },
+    "include": ["lib/**/*.ts", "lib/**/*.tsx", "@girs/**/*.d.ts"],
+    "exclude": ["node_modules", "dist"],
+}

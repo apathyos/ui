@@ -1,0 +1,81 @@
+{
+    "name": "@apathyos/ui",
+    "version": "1.0.0",
+    "description": "Collection of reusable components for apathyos desktop environment",
+    "author": "apathoid",
+    "homepage": "https://github.com/apathyos/ui#readme",
+    "type": "module",
+    "license": "AGPL-3.0-only",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/apathyos/ui.git"
+    },
+    "files": [
+        "./dist",
+        "./lib/**/*.scss",
+        "./package.json",
+        "./LICENSE",
+        "./README.md"
+    ],
+    "exports": {
+        ".": {
+            "sass": "./lib/styles/index.scss"
+        },
+        "./components": {
+            "types": "./dist/components/index.d.ts",
+            "import": "./dist/components/index.js"
+        },
+        "./hooks": {
+            "types": "./dist/hooks/index.d.ts",
+            "import": "./dist/hooks/index.js"
+        },
+        "./utils": {
+            "types": "./dist/utils/index.d.ts",
+            "import": "./dist/utils/index.js"
+        },
+        "./types": {
+            "types": "./dist/types/index.d.ts",
+            "import": "./dist/types/index.js"
+        },
+        "./styles": {
+            "sass": "./lib/styles/index.scss"
+        },
+        "./styles/animation": {
+            "sass": "./lib/styles/animation.scss"
+        },
+        "./styles/colors": {
+            "sass": "./lib/styles/colors.scss"
+        },
+        "./styles/fonts": {
+            "sass": "./lib/styles/fonts.scss"
+        },
+        "./styles/geometry": {
+            "sass": "./lib/styles/geometry.scss"
+        },
+        "./styles/mixins": {
+            "sass": "./lib/styles/mixins.scss"
+        }
+    },
+    "scripts": {
+        "types": "ags types -u -d .",
+        "typecheck": "tsc -p tsconfig.json --noEmit",
+        "build": "tsc -p tsconfig.build.json && tsc-alias -p tsconfig.build.json",
+        "prepack": "npm run build"
+    },
+    "dependencies": {
+        "@apathoid/utils": "1.3.0",
+        "@apathyos/shared": "1.0.0",
+        "classnames": "2.5.1",
+        "lodash": "4.18.1"
+    },
+    "devDependencies": {
+        "@apathoid/eslint-config": "1.3.0",
+        "@types/lodash": "4.17.25",
+        "tsc-alias": "1.9.12",
+        "typescript": "npm:@typescript/typescript6@^6.0.0",
+        "typescript-7": "npm:typescript@7.1.2"
+    },
+    "peerDependencies": {
+        "gnim": "1.9.1"
+    }
+}

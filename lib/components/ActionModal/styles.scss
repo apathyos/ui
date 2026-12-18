@@ -1,0 +1,16 @@
+@use '../../styles/fonts.scss';
+@use '../../styles/geometry.scss';
+
+.action-modal__summary {
+    font-size: fonts.$font-size-l;
+    padding: geometry.$padding-m geometry.$padding-m;
+    min-width: inherit;
+}
+
+.action-modal-buttons {
+    padding: geometry.$padding-s 0;
+}
+
+.action-modal__button {
+    min-width: geometry.$size-xl;
+}

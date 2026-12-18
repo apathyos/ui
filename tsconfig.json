@@ -1,0 +1,22 @@
+{
+    "compilerOptions": {
+        "jsx": "react-jsx",
+        "jsxImportSource": "ags/gtk4",
+        "target": "esnext",
+        "lib": ["ESNext"],
+        "module": "esnext",
+        "moduleResolution": "Bundler",
+        "noEmit": true,
+        "paths": {
+            "#types/*": ["./lib/types/*"],
+            "@/*": ["./lib/*"],
+            "@base/*": ["./lib/components/base/*"],
+            "@components/*": ["./lib/components/*"],
+            "@hooks/*": ["./lib/hooks/*"],
+            "@utils/*": ["./lib/utils/*"],
+        },
+        "skipLibCheck": true,
+        "strict": true,
+    },
+    "include": ["lib/**/*.ts", "lib/**/*.tsx", "@girs/**/*.d.ts"],
+}
